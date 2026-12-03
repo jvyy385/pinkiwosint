@@ -6,7 +6,7 @@ JSON / CSV / PDF, rotation de proxys et serveur MCP.
 
 ## Installation
 
-    git clone https://github.com/TON_PSEUDO/pinkiwosint.git
+    git clone https://github.com/jvyy385/pinkiwosint.git
     cd pinkiwosint
     python -m venv .venv && source .venv/bin/activate
     pip install -e ".[pdf,mcp]"
