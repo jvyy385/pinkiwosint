@@ -1,0 +1,1 @@
+"""Éléments d'interface en ligne de commande : bannière et astuces."""

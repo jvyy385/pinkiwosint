@@ -1,0 +1,1 @@
+"""Utilitaires annexes : mise à jour du paquet et vérification de version."""

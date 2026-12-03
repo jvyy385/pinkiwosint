@@ -1,0 +1,1 @@
+"""Cœur de pinkiwosint : moteur, modèle de résultat, orchestration, rendus."""

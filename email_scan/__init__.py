@@ -1,0 +1,1 @@
+"""Modules de scan par e-mail, organisés par catégorie."""
