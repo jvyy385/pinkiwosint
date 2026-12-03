@@ -1,0 +1,49 @@
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"
+
+[project]
+name = "pinkiwosint"
+version = "0.1.0"
+description = "Suite OSINT email/username — reconnaissance multi-vecteurs, métadonnées de profil et pivots croisés"
+readme = "README.md"
+license = {file = "LICENSE"}
+authors = [
+  {name = "pinki", email = "toi@exemple.com"}
+]
+
+dependencies = [
+  "httpx[http2]>=0.27,<0.29",
+  "socksio>=1.0,<2",
+  "colorama>=0.4,<1",
+  "curl_cffi>=0.7,<1",
+  "rich>=13.0.0"
+]
+
+requires-python = ">=3.10"
+keywords = ["osint", "email-osint", "username-osint", "python", "cli-tool", "cybersecurity", "threat-intelligence"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "pytest-anyio", "anyio[trio]", "mcp>=1.2.0,<2"]
+pdf = ["reportlab>=4.0.0", "pillow>=10.0.0", "svglib>=1.5.0"]
+mcp = ["mcp>=1.2.0,<2"]
+
+[project.urls]
+Homepage = "https://github.com/jvyy385/pinkiwosint"
+
+[project.scripts]
+pinkiwosint = "pinkiwosint.__main__:main"
+pinkiwosint-mcp = "pinkiwosint.mcp.server:main"
+
+[tool.flit.module]
+name = "pinkiwosint"
+
+[tool.flit.sdist]
+exclude = ["tests/", "docs/", ".github/", ".git", ".gitignore", "__pycache__/", "**/__pycache__/", "*.pyc"]
+
+[tool.pytest.ini_options]
+pythonpath = "."
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+ignore = ["E701", "E401"]
